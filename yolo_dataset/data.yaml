@@ -1,0 +1,6 @@
+path: C:\Users\pstanam.MRX\Projects Coding\Fence blueprint\yolo_dataset
+train: images/train
+val: images/val
+names:
+  0: kernel_image
+nc: 1

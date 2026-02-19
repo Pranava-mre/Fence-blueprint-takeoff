@@ -1,0 +1,5 @@
+Differences Observed
+1) We have to highlight the  "-x-" symbol as this represents " Existing Fence"
+2) We have to highlight "-o-" as this represents a proposed sign
+Questions:
+1) should we only work on the highlighted "keyed notes"? or just the Fence related things?
